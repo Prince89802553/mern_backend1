@@ -1,0 +1,17 @@
+const express =require("express")
+const app=express()
+const port=3000
+require('dotenv').config()
+
+
+app.get('/',(req,res)=>{
+    res.send('hello world');
+})
+
+app.get('/home',(req,res)=>{
+    res.send("welcome To home page")
+})
+
+app.listen(process.env.PORT,()=>{
+    console.log(`run at ${port}`)
+})
